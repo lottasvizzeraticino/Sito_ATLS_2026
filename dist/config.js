@@ -5,6 +5,6 @@ window.ATLS_CONFIG = {
   formEndpoint: '',
   documentsUrl: '', // Inserire il link pubblico della cartella OneDrive.
   infoEmail: 'info@lottasvizzera.ch',
-  membershipEmail: 'crotta@bluewin.ch',
+  membershipEmail: 'info@lottasvizzera.ch',
   partnerEmail: 'sviluppo@lottasvizzera.ch'
 };

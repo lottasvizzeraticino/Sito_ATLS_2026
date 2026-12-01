@@ -12,7 +12,7 @@ La versione Sites è privata e usa la modalità `compose`: i formulari preparano
 
 Il pacchetto `output/ATLS-sito-nuovo-Hostpoint.zip` contiene i file da caricare nella cartella pubblica del dominio. Il pacchetto imposta `emailMode: 'server'` e l’endpoint `api/forms.php`.
 
-Requisiti: PHP 8.1+ con funzione `mail()` configurata per il dominio. L’endpoint valida i dati, limita le richieste, evita destinatari arbitrari e invia le adesioni a `crotta@bluewin.ch`, gli eventi a `info@lottasvizzera.ch`. Va verificata la ricezione di una richiesta di prova dopo il caricamento. La consegna reale non è stata testata da questo ambiente; PHP non è installato nel runtime locale.
+Requisiti: PHP 8.1+ con funzione `mail()` configurata per il dominio. L’endpoint valida i dati, limita le richieste, evita destinatari arbitrari e invia le adesioni e le richieste per eventi a `info@lottasvizzera.ch`. Va verificata la ricezione di una richiesta di prova dopo il caricamento. La consegna reale non è stata testata da questo ambiente; PHP non è installato nel runtime locale.
 
 Se il servizio email non è configurato, il sito mostra l’errore e propone il messaggio compilato. Non mostra un falso invio riuscito. Per usare sempre la posta del visitatore impostare `emailMode: 'compose'` nel file `config.js`.
 

@@ -55,7 +55,7 @@ $attempts[] = time(); rewind($rateFile); ftruncate($rateFile, 0); fwrite($rateFi
 $labels = ['tipo_membro'=>'Tipo di adesione', 'cognome'=>'Cognome', 'nome'=>'Nome', 'via'=>'Via e numero', 'cap'=>'CAP', 'luogo'=>'Luogo', 'nascita'=>'Data di nascita', 'natel'=>'Natel', 'telefono'=>'Telefono', 'email'=>'Email', 'quota'=>'Contributo annuale CHF', 'data'=>'Data della richiesta', 'firma'=>'Nome digitato per conferma', 'evento'=>'Evento', 'data_evento'=>'Data evento', 'orario'=>'Orario indicativo', 'luogo_evento'=>'Luogo evento', 'durata'=>'Durata desiderata', 'pubblico'=>'Pubblico previsto', 'informazioni'=>'Informazioni', 'consenso'=>'Consenso'];
 $body = "Richiesta dal sito ATLS\n\n";
 foreach ($labels as $key => $label) if (isset($data[$key])) $body .= $label . ': ' . trim($data[$key]) . "\n";
-$to = $type === 'membership' ? 'crotta@bluewin.ch' : 'info@lottasvizzera.ch';
+$to = 'info@lottasvizzera.ch';
 $subject = $type === 'membership' ? 'ATLS - Richiesta di adesione' : 'ATLS - Richiesta evento';
 $headers = ['From'=>'ATLS <info@lottasvizzera.ch>', 'Reply-To'=>$email, 'MIME-Version'=>'1.0', 'Content-Type'=>'text/plain; charset=UTF-8'];
 if (!mail($to, $subject, $body, $headers)) respond(503, 'Invio non riuscito. Scrivici via email.');

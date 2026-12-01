@@ -41,7 +41,8 @@ if(form){
   const labels=isGerman?{tipo_membro:'Art der Mitgliedschaft',cognome:'Nachname',nome:'Vorname',via:'Strasse und Hausnummer',cap:'PLZ',luogo:'Ort',nascita:'Geburtsdatum',natel:'Mobiltelefon',telefono:'Telefon',email:'E-Mail',quota:'Jahresbeitrag CHF',data:'Datum der Anfrage',firma:'Name zur Bestätigung',evento:'Anlass',data_evento:'Datum des Anlasses',orario:'Ungefähre Uhrzeit',luogo_evento:'Ort und Adresse des Anlasses',durata:'Gewünschte Dauer',pubblico:'Erwartete Teilnehmendenzahl',informazioni:'Informationen und Wünsche',consenso:'Einwilligung zur Bearbeitung dieser Anfrage'}:{tipo_membro:'Tipo di adesione',cognome:'Cognome',nome:'Nome',via:'Via e numero',cap:'CAP',luogo:'Luogo',nascita:'Data di nascita',natel:'Natel',telefono:'Telefono',email:'Email',quota:'Contributo annuale CHF',data:'Data della richiesta',firma:'Nome digitato per conferma',evento:'Evento',data_evento:'Data evento',orario:'Orario indicativo',luogo_evento:'Luogo e indirizzo evento',durata:'Durata desiderata',pubblico:'Partecipanti / pubblico previsto',informazioni:'Informazioni e richieste',consenso:'Consenso al trattamento per questa richiesta'};
   const subject=type==='membership'?words.membershipSubject:words.eventSubject+values.evento;
   const body=Object.entries(values).filter(([k])=>labels[k]).map(([k,v])=>`${labels[k]}: ${v||words.empty}`).join('\n');
-  const recipient=type==='membership'?(config.membershipEmail||'crotta@bluewin.ch'):(config.infoEmail||'info@lottasvizzera.ch');
+  const infoEmail = config.infoEmail || 'info@lottasvizzera.ch';
+  const recipient = type === 'membership' ? config.membershipEmail || infoEmail : infoEmail;
   const mailto=`mailto:${recipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   if(config.emailMode==='server'&&config.formEndpoint){
    submit.disabled=true;
