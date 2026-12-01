@@ -40,3 +40,73 @@ h1,h2,h3{font-weight:600;letter-spacing:-.035em;line-height:1.2}h1{font-size:cla
 @media(max-width:1050px){.culture-value-cards{grid-template-columns:repeat(3,minmax(0,1fr))}.culture-timeline{gap:40px 30px}.culture-rules-detail{gap:35px}}
 @media(max-width:720px){.culture-timeline article{grid-template-columns:1fr}.culture-timeline figure{max-width:100%}.culture-community-grid img,.culture-values-hero img{height:auto;min-height:0}.culture-value-cards{grid-template-columns:1fr 1fr}.back-contact-grid{grid-template-columns:1fr 1fr;gap:24px 16px}.changing-grip,.coronation,.organisation-details{grid-template-columns:1fr;gap:24px}.changing-grip figure{justify-self:start;width:100%;max-width:none}.reader-section{margin:35px 0;padding-top:25px}.culture-rules-detail{gap:28px}.federation-counts{gap:35px}.reader-note{padding:20px}.culture-timeline{gap:36px}.culture-community-grid{gap:36px}}
 @media(max-width:390px){.culture-value-cards{grid-template-columns:1fr}.federation-counts dd{font-size:36px}}
+
+/* Consistent media sizes within each gallery. */
+.culture-chapter {
+  --gallery-gap: clamp(1rem, 2.8vw, 2rem);
+  --gallery-row-gap: clamp(1.75rem, 4vw, 3rem);
+  padding-block: clamp(2.5rem, 5vw, 4.25rem) clamp(1.75rem, 3vw, 2.75rem);
+}
+
+.culture-chapter-head { margin-bottom: var(--gallery-row-gap); }
+
+.culture-timeline,
+.culture-photo-stories,
+.culture-community-grid,
+.festival-reader-levels {
+  gap: var(--gallery-row-gap) var(--gallery-gap);
+}
+
+.culture-timeline article { gap: 1rem; padding-top: 1rem; }
+.culture-photo-stories article > div:last-child,
+.culture-community-grid article > div { padding-top: 1rem; }
+
+.culture-timeline figure img,
+.culture-photo-stories .single-photo img,
+.culture-basics figure img,
+.grip-steps figure img,
+.tech-steps figure img,
+.culture-bridge .photo-pair img,
+.back-contact-grid img,
+.festival-reader-levels img,
+.festival-reader-esaf img,
+.festival-reader-specials img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.culture-timeline figure img {
+  object-fit: contain;
+  background: var(--sand);
+}
+
+.culture-bridge .photo-pair img,
+.back-contact-grid img { object-fit: contain; }
+
+.festival-reader-award-pair img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  max-height: 205px;
+  margin-bottom: 1rem;
+  object-fit: contain;
+}
+
+.culture-community-grid img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.culture-community-grid .full-photo { object-fit: contain; background: var(--sand); }
+.culture-community-grid .match-photo { object-position: center 51%; }
+
+.chapter-next { padding-block: 1.25rem .5rem; }
+
+@media (max-width: 600px) {
+  .chapter-next > strong { margin-top: .35rem; }
+  .festival-reader-specials article { gap: 1rem; }
+}
