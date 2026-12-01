@@ -32,7 +32,6 @@ Se il servizio email non è configurato, il sito mostra l’errore e propone il 
 - Indirizzo verificato sul sito CMFG Arena: Via Ciossa 5, 6806 Sigirino (https://cmfgarena.ch/it/Contatti).
 - Dossier partner ATLS: identità e comitato (6 persone).
 - Utente: 10 attivi, 7 giovani, 20 CHF quota minima.
-- Assemblea 2025 nel rapporto annuale 2026: 251 membri passivi; rapporto presidente 2026: un membro d’onore (Edi Ritter).
 - Partner esistente verificato: Cetra Alimentari SA. Nessuna proposta commerciale viene presentata come accordo concluso.
 - Formulario originale nella cartella membri: campi anagrafici, tipo adesione e conferma.
 - Pannelli culturali: PDF finale DEF04 della consegna grafica; storia ticinese separata dai sei capitoli.
